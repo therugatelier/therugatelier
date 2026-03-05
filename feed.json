@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "therugatelier.co",
+    "description": "",
+    "home_page_url": "https://www.therugatelier.co",
+    "feed_url": "https://www.therugatelier.co/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "hamed"
+    },
+    "items": [
+    ]
+}
